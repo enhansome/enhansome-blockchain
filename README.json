@@ -21,7 +21,7 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-07-28T05:17:23Z",
-                "open_issues": 1259,
+                "open_issues": 1268,
                 "owner": "xpaysh",
                 "repo": "awesome-x402",
                 "stars": 309,
@@ -67,7 +67,7 @@
                 "open_issues": 195,
                 "owner": "bitcoinbook",
                 "repo": "bitcoinbook",
-                "stars": 25364,
+                "stars": 25363,
                 "topics": [
                   "bitcoin",
                   "bitcoin-api",
@@ -91,10 +91,10 @@
                 "language": "Wikitext",
                 "license": null,
                 "last_commit": "2026-11-25T14:24:35Z",
-                "open_issues": 70,
+                "open_issues": 71,
                 "owner": "bitcoin",
                 "repo": "bips",
-                "stars": 11054,
+                "stars": 11053,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:15:10.473Z"
@@ -110,7 +110,7 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-27T20:04:37Z",
-            "open_issues": 830,
+            "open_issues": 833,
             "owner": "bitcoin",
             "repo": "bitcoin",
             "stars": 90781,
@@ -143,7 +143,7 @@
                 "open_issues": 1,
                 "owner": "ethereumbook",
                 "repo": "ethereumbook",
-                "stars": 21555,
+                "stars": 21556,
                 "topics": [
                   "blockchain",
                   "book",
@@ -177,7 +177,7 @@
                 "open_issues": 1,
                 "owner": "ethereumbook",
                 "repo": "ethereumbook",
-                "stars": 21555,
+                "stars": 21556,
                 "topics": [
                   "blockchain",
                   "book",
@@ -234,10 +234,10 @@
                     "language": "Solidity",
                     "license": "MIT",
                     "last_commit": "2026-11-28T03:10:10Z",
-                    "open_issues": 343,
+                    "open_issues": 345,
                     "owner": "OpenZeppelin",
                     "repo": "openzeppelin-contracts",
-                    "stars": 27372,
+                    "stars": 27370,
                     "topics": [
                       "ethereum",
                       "evm",
@@ -309,11 +309,11 @@
                     "id": 44971752,
                     "language": "Python",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-28T09:21:28Z",
-                    "open_issues": 592,
+                    "last_commit": "2026-11-29T07:01:22Z",
+                    "open_issues": 617,
                     "owner": "ethereum",
                     "repo": "EIPs",
-                    "stars": 14070,
+                    "stars": 14072,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:15:10.473Z"
@@ -330,11 +330,11 @@
                     "id": 44971752,
                     "language": "Python",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-28T09:21:28Z",
-                    "open_issues": 592,
+                    "last_commit": "2026-11-29T07:01:22Z",
+                    "open_issues": 617,
                     "owner": "ethereum",
                     "repo": "EIPs",
-                    "stars": 14070,
+                    "stars": 14072,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:15:10.473Z"
@@ -394,7 +394,7 @@
                     "open_issues": 86,
                     "owner": "xuperchain",
                     "repo": "xuperchain",
-                    "stars": 1705,
+                    "stars": 1704,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:15:10.473Z"
@@ -415,7 +415,7 @@
                     "open_issues": 86,
                     "owner": "xuperchain",
                     "repo": "xuperchain",
-                    "stars": 1705,
+                    "stars": 1704,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:15:10.473Z"
@@ -436,7 +436,7 @@
                     "open_issues": 86,
                     "owner": "xuperchain",
                     "repo": "xuperchain",
-                    "stars": 1705,
+                    "stars": 1704,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:15:10.473Z"
@@ -546,7 +546,7 @@
                 "open_issues": 86,
                 "owner": "xuperchain",
                 "repo": "xuperchain",
-                "stars": 1705,
+                "stars": 1704,
                 "topics": []
               },
               "title": "XuperChain",
@@ -598,11 +598,11 @@
                 "id": 1031873748,
                 "language": "Python",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-27T14:36:59Z",
-                "open_issues": 1439,
+                "last_commit": "2026-11-28T20:16:17Z",
+                "open_issues": 1502,
                 "owner": "Chain-Love",
                 "repo": "chain-love",
-                "stars": 327,
+                "stars": 328,
                 "topics": []
               },
               "first_seen": "2026-11-11T10:40:46.805Z"
@@ -727,8 +727,8 @@
                 "id": 796633002,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T17:57:19Z",
-                "open_issues": 180,
+                "last_commit": "2026-11-28T12:04:40Z",
+                "open_issues": 168,
                 "owner": "erpc",
                 "repo": "erpc",
                 "stars": 807,
@@ -843,7 +843,7 @@
             "open_issues": 11,
             "owner": "anders94",
             "repo": "blockchain-demo",
-            "stars": 5664,
+            "stars": 5663,
             "topics": [
               "bitcoin",
               "blockchain",
@@ -894,7 +894,7 @@
             "open_issues": 7,
             "owner": "openblockchains",
             "repo": "awesome-blockchains",
-            "stars": 3780,
+            "stars": 3779,
             "topics": [
               "blockchain",
               "content-addressable-storage",
@@ -1336,10 +1336,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T21:11:12Z",
-                "open_issues": 562,
+                "open_issues": 567,
                 "owner": "monero-project",
                 "repo": "monero",
-                "stars": 11021,
+                "stars": 11023,
                 "topics": [
                   "blockchain",
                   "c-plus-plus",
@@ -1371,7 +1371,7 @@
                 "open_issues": 6,
                 "owner": "liuchengxu",
                 "repo": "blockchain-tutorial",
-                "stars": 2453,
+                "stars": 2452,
                 "topics": [
                   "bitcoin",
                   "blockchain",
@@ -1756,7 +1756,7 @@
                 "open_issues": 13,
                 "owner": "hashgraph-online",
                 "repo": "standards-sdk",
-                "stars": 1286,
+                "stars": 1287,
                 "topics": [
                   "agents",
                   "ai",
@@ -1931,7 +1931,7 @@
             "language": null,
             "license": null,
             "last_commit": "2023-04-30T14:43:16Z",
-            "open_issues": 18,
+            "open_issues": 19,
             "owner": "decrypto-org",
             "repo": "blockchain-papers",
             "stars": 2541,
@@ -1958,7 +1958,7 @@
                 "open_issues": 195,
                 "owner": "bitcoinbook",
                 "repo": "bitcoinbook",
-                "stars": 25364,
+                "stars": 25363,
                 "topics": [
                   "bitcoin",
                   "bitcoin-api",
@@ -1985,7 +1985,7 @@
                 "open_issues": 1,
                 "owner": "ethereumbook",
                 "repo": "ethereumbook",
-                "stars": 21555,
+                "stars": 21556,
                 "topics": [
                   "blockchain",
                   "book",
@@ -2207,7 +2207,7 @@
                     "language": null,
                     "license": "CC0-1.0",
                     "last_commit": "2026-07-28T05:17:23Z",
-                    "open_issues": 1259,
+                    "open_issues": 1268,
                     "owner": "xpaysh",
                     "repo": "awesome-x402",
                     "stars": 309,
@@ -2246,8 +2246,8 @@
                     "id": 1227923180,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T11:23:18Z",
-                    "open_issues": 87,
+                    "last_commit": "2026-11-28T20:11:33Z",
+                    "open_issues": 95,
                     "owner": "gosodax",
                     "repo": "sodax-sdks",
                     "stars": 8,
@@ -2353,7 +2353,7 @@
                         "open_issues": 17,
                         "owner": "stefanoviana",
                         "repo": "deepalpha",
-                        "stars": 57,
+                        "stars": 58,
                         "topics": [
                           "ai-trading",
                           "algorithmic-trading",
@@ -2448,10 +2448,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T00:50:23Z",
-                "open_issues": 172,
+                "open_issues": 174,
                 "owner": "Scottcjn",
                 "repo": "Rustchain",
-                "stars": 659,
+                "stars": 660,
                 "topics": [
                   "agent-authentication",
                   "agent-economy",
@@ -2490,10 +2490,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-07T02:26:41Z",
-                "open_issues": 889,
+                "open_issues": 890,
                 "owner": "Scottcjn",
                 "repo": "rustchain-bounties",
-                "stars": 280,
+                "stars": 281,
                 "topics": [
                   "ai-agents",
                   "blockchain",
@@ -2537,7 +2537,7 @@
                 "open_issues": 195,
                 "owner": "bitcoinbook",
                 "repo": "bitcoinbook",
-                "stars": 25364,
+                "stars": 25363,
                 "topics": [
                   "bitcoin",
                   "bitcoin-api",
@@ -2558,7 +2558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:36:34.758Z",
+    "last_updated": "2026-11-29T11:46:23.662Z",
     "original_repository_info": {
       "archived": false,
       "description": "⚡️Curated list of resources for the development and applications of blockchain.",
@@ -2567,7 +2567,7 @@
       "language": "Go",
       "license": "MIT",
       "last_commit": "2026-11-23T07:43:40Z",
-      "open_issues": 3,
+      "open_issues": 4,
       "owner": "yjjnls",
       "repo": "awesome-blockchain",
       "stars": 3644,
